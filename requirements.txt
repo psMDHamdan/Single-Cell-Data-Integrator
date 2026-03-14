@@ -1,0 +1,13 @@
+scanpy
+torch
+torchvision
+click
+pandas
+numpy
+h5py
+anndata
+scipy
+matplotlib
+seaborn
+tqdm
+requests
